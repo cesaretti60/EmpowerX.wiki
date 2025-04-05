@@ -26,6 +26,7 @@ Execut* ive Summary
 📎 Download the full checklist:  
 
 📄 Declaration template:  
+https://github.com/cesaretti60/EmpowerX/blob/main/STATUTORY%20DECLARATION%20OF%20HONOUR.docx
 
 2. Complete the Onboarding Form
 All applicants must sign the onboarding agreement and submit the required declarations.
