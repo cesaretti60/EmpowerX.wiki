@@ -24,6 +24,7 @@ Execut* ive Summary
 * Copy of valid ID documents  
 
 📎 Download the full checklist:  
+https://github.com/cesaretti60/EmpowerX/blob/main/Required%20Documents%20Project%20EmpowerX.pdf
 
 📄 Declaration template:  
 https://github.com/cesaretti60/EmpowerX/blob/main/STATUTORY%20DECLARATION%20OF%20HONOUR.docx
