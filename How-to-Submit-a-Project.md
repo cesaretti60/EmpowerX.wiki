@@ -10,7 +10,7 @@ Here’s how to submit your project to be evaluated by the community and the Exp
 ✅ Step-by-Step Submission Process
 1. Prepare Your Documents
 Before applying, make sure you have the following ready:
-Execut* ive Summary  
+* Executive Summary  
 * Business Plan  
 * Technical Documentation  
 * SWOT Analysis  
@@ -47,4 +47,4 @@ Submit your documents via the official DAO interface or by direct invitation (Be
 - Founders willing to work transparently and in compliance with MiCAR principles
 
 📫 For questions, contact:  
-projects@empowerx.io (or use the form provided in the DAO dashboard)
+projects@empowermentlabs.eu (or use the form provided in the DAO dashboard)
