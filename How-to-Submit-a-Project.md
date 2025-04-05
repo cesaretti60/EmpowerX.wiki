@@ -23,11 +23,9 @@ Before applying, make sure you have the following ready:
 * Statutory Declaration of Honour (for anyone with >20% voting rights or signing authority)  
 * Copy of valid ID documents  
 
-📎 Download the full checklist:  
-https://github.com/cesaretti60/EmpowerX/blob/main/Required%20Documents%20Project%20EmpowerX.pdf
+📎 Download the full checklist:  [Download](https://github.com/cesaretti60/EmpowerX/blob/main/Required%20Documents%20Project%20EmpowerX.pdf)
 
-📄 Declaration template:  
-https://github.com/cesaretti60/EmpowerX/blob/main/STATUTORY%20DECLARATION%20OF%20HONOUR.docx
+📄 Declaration template:  [Template](https://github.com/cesaretti60/EmpowerX/blob/main/STATUTORY%20DECLARATION%20OF%20HONOUR.docx)
 
 2. Complete the Onboarding Form
 All applicants must sign the onboarding agreement and submit the required declarations.
